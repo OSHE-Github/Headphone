@@ -1,5 +1,6 @@
 # Headphone
 This is the GitHub repository for the OSHE WMTU modular headphone project.
+<img width="600" height="553" alt="image" src="https://github.com/user-attachments/assets/ad4bb05d-c47f-4cd8-a6ce-aabff7be6a59" />
 
 ## Overview
 This project aims to design a pair of modular headphones. It accomplishes this by having different modules, interchange=able parts, and plenty of customizable features the user can tune to their preferences.
