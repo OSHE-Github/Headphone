@@ -52,6 +52,18 @@ The controls are as follows:
 - Press in the preset menu to go to the next preset.
 - Hold in the preset menu to use that preset and go back to the radio tuning menu.
 #### Hardware
+The radio module uses the following parts (see the BOM for details):
+- RDA5708M Breakout Board.
+- Adafruit SSD1306 OLED Screen.
+- Rotary Encoder.
+<br>
+These parts are connected via the following pin assignments:
+
+- `I2C SDA......18`
+- `I2C SCL......19`
+- `Encoder CLK..2`
+- `Encoder DT...3`
+- `Encoder SW...14`
 
 #### Software
 The radio module uses a library to interface with the RDA5807 radio module and the SSD1306. Due to the limited resources available on the Arduino Nano, complete screen buffers couldn't be held so a library to use just Ascii data on it had to be used. Additionally, the same ButtonEvents library that was used in the MP3Module is used here to simplify the handling of button gestures.
@@ -75,7 +87,7 @@ As of now there is just one module housing that is very generic with a place for
 ### Driver Housings/Acoustics
 Use the driver housing labeled Final Driver Housing and the gaskets next to it for the best seal. They can be assembled with a very small amount of superglue, but will friction fit for the most part. MUST randomize or space the layer seams on the gaskets when printing or the section with the seam will not fit properly. DO NOT glue the driver housing into the ear cup since if you do this there will be no way to take them apart anymore without damaging the unit. For the rear gasket on the back of the driver some hot glue can be used to enhance the seal and hold the driver more securely. To seal the front of the driver's contact with the housing use a VERY thin strand of blue tac around the edges. For deeper frequency response and balanced highs it is recommended to put a ring of high density 1/2 inch acoustic fabric (I used 1/2 inch dishwasher insulation lining fabric which works too). In addition to the foam a thin metal grating was used to retain the foam and further balance the frequency response. The recommended 40mm drivers that the housings are tuned for are linked below (others can be used in theory if they have the same dimensions, but DO NOT cheap out on the drivers as they can make or break the whole build).
 
-https://www.amazon.com/Voarmaks-Headphone-Speaker-Driver-Compatible/dp/B0BWDJYKR7/ref=sr_1_6?crid=23H2IZ6O596KC&dib=eyJ2IjoiMSJ9.WO80dWQJJwShqxI5XguqylR8mHbH0HH_VP1-b2nrQe4aOXqa9pRTSG7XG6S4SyVcsRNEThPrn655_zmXN3GZ_JeQs5F0fwUFmyhp-lDJXnRCoQxFAu0_ZZnaApt8b3MZKsarjtRmJe9EkmNjUfRrsvWMOQPMy8pYWdZLDXg1VSSLlW5wZ5mlW48MragTuViWHbLBXxsPmSoc2C2Rrof3kJi97_9Y112M3U3ot-gY5ig.D0r_XZag9KoMkt8aC-Reo7W48SmTIineW5O4-q4G0CE&dib_tag=se&keywords=40+mm+headphone+drivers&qid=1797266141&sprefix=40+mm+headphone+driver%2Caps%2C142&sr=8-6
+[Get the drivers that we used (Amazon)](https://a.co/d/09uMJAed)
 
 Side Sliced View of Assembled Driver Housing
 <img width="1097" height="645" alt="image" src="https://github.com/user-attachments/assets/055cab4d-0abc-4347-8846-a76b046922ce" />
@@ -83,9 +95,6 @@ Side Sliced View of Assembled Driver Housing
 ### Misc
 For following along to build the headphones use the parts in the folder titled "Final Builds (For Now)". There are cat ears that can clip on to the top of the headband for added flair and coolness. All renditions of the design were kept and visible for documentation purposes, but the use of most of the designs are not utilized for a reason so their use is not recommended. For a band cushion and ear pads any product compatible with the Beyerdynamic DT 770 pro line can be used. This platform was referenced since it is large and comfortable as well has having a plethora of both budget and luxury options options for both band and ear pads. The link below is a budget example with both a band and ear pad set for $15 at the time of writing this.
 
-https://www.amazon.com/Compatible-Beyerdynamic-DT770S-Replacement-Earpads/dp/B0F9WVFBCC/ref=sr_1_3?dib=eyJ2IjoiMSJ9.XR3fmoiTdDPl8aT-dyZCSu4XqcRs2XSlnYHBgaPSTVGIj7xDZNktNqdZvniL9kAL_qYvyOq-mb-HTTpL9iJwXFh7iXJC74W4CKtWstsYNJzeR6WZMC42aCoIYutOh4-R6cVNwV0VyqICdwWo0EXR-GqSt3CKZMDeP78jYFRW6ZUd7oq7luqc2FSywmIgr7jwMoKxR9BfszcgQSVpoNGYilgkWgZkmI7_ieVhSJtCPCI.5WrQ-vyNThpzr58_BOk6ahvjUdhBoR8Md_vq_UcUSeI&dib_tag=se&keywords=dt990+ear+pads&qid=1797265926&sr=8-3 
-
-## Other Features
-There are assemblies provided in the CAD document that give relatively comprehensive compilations of components that can help lead the process of assembling the unit.
+[Get the earpads that we used (Amazon)](https://a.co/d/0gpapOUl)
 
 ## Considerations
