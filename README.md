@@ -58,9 +58,13 @@ The controls are as follows:
 - Hold in the preset menu to use that preset and go back to the radio tuning menu.
 #### Hardware
 The radio module uses the following parts (see the BOM for details):
-- RDA5708M Breakout Board.
+- RDA5807M Breakout Board.
 - Adafruit SSD1306 OLED Screen.
 - Rotary Encoder.
+
+The wiring and parts chosen for the radio module was referenced from a github repository detailing the use and code needed to use the RDA5807M and RDA5807 modules at a basic level. That github repository can be referenced here: https://github.com/pu2clr/RDA5807 .
+The the decision was made to use the RDA5807M due to its compact size compared to the larger RDA5807. The M variant itself also included the 32 MHz clock crystal needed for the tuning circuit, making it truly a plug and play addition for the project. From there, the FM module gets hooked up to an antenna, the audio amplifier since it lacks an onboard one, and to the microcontroller used to control the tuning. The microcontroller used for this module is an Arduino Nano, also chosen for its compactness and ease of programming through the use of the Arduino IDE programming language. Originally the tuning and presets were controlled via physical buttons which controlled presets and tuning but the decision to use a rotary encoder for FM control which was chosen and will be covered in detail in both the Software and MP3 Player sections of this report.
+
 <br>
 These parts are connected via the following pin assignments:
 
