@@ -61,18 +61,24 @@ For controls, the radio module uses a rotary encoder like the MP3 module does. T
 
 ### Headbands
 #### Materials/Parameters
-First try, solid headband to learn elasticities of various infills, thicknesses, wall loops, and materials. Settled around 15% infill, 3-5mm thickness, and 2 wall loops for PLA. Due to some issues with creep (plastic deformation) over time the transition to PTEG-CF was made. With this material the tentative parameters are 100% infill, 4mm thickness, and 2 wall loops (somewhat irrelevant at 100% infill).
+The foldable (sport) headband FDM printable in PLA at 15% infill, 3-5mm thickness, and 2 wall loops. For all other parts 100% infill is recommended for optimal acoustics. Due to some issues with creep (plastic deformation) over time PTEG-CF should be used. With this material the tentative parameters are 100% infill, 4mm thickness, and 2 wall loops (somewhat irrelevant at 100% infill). This material has not been tested yet, but in theory should offer more clamping force and long-term resilience. Two 8mm M2 screws are used on each side of the sport band to attach the yokes to the band component. The studio band is unfinished and can be disregarded for now.
 
 #### Design Variations
+Currently there are two complete headband designs. One is the fixed/solid band and the other is the same design with hinges so it can be easily folded for transportation. Both designs have a small, medium, and large size.
 
 ### Ear Cups
+The current ear cup options are one with a cutout for a media monitoring/UI screen and the other is a closed cup with a cartridge-style module slot. The acoustics are the same for each as the driver housings are separate from the cups on each side. The intended configuration is the screen/UI cup of the left and module cup on the right, however this can be changed based on preference.
 
 ### Modules
+As of now there is just one module housing that is very generic with a place for a 3.5mm aux and Molex connection point. There will be different module housings for each specific module eventually (mp3, radio, etc...).
 
 ### Driver Housings/Acoustics
+Use the driver housing labeled Final Driver Housing and the gaskets next to it for the best seal. They can be assembled with a very small amount of superglue, but will friction fit for the most part. MUST randomize or space the layer seams on the gaskets when printing or the section with the seam will not fit properly. DO NOT glue the driver housing into the ear cup since if you do this there will be no way to take them apart anymore without damaging the unit. For the rear gasket on the back of the driver some hot glue can be used to enhance the seal and hold the driver more securely. To seal the front of the driver's contact with the housing use a VERY thin strand of blue tac around the edges. For deeper frequency response and balanced highs it is recommended to put a ring of high density 1/2 inch acoustic fabric (I used 1/2 inch dishwasher insulation lining fabric which works too). In addition to the foam a thin metal grating was used to retain the foam and further balance the frequency response.
 
 ### Misc
+For following along to build the headphones use the parts in the folder titled "Final Builds (For Now)". There are cat ears that can clip on to the top of the headband for added flair and coolness. All renditions of the design were kept and visible for documentation purposes, but the use of most of the designs are not utilized for a reason so their use is not recommended.
 
 ## Other Features
+There are assemblies provided in the CAD document that give relatively comprehensive compilations of components that can help lead the process of assembling the unit.
 
 ## Considerations
