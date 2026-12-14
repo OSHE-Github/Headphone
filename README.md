@@ -1,5 +1,5 @@
 # Headphone
-This is the GitHub repository for the OSHE WMTU modular headphone project.
+This is the GitHub repository for the [OSHE](https://oshe.io) WMTU modular headphone project.
 <img width="600" height="553" alt="image" src="https://github.com/user-attachments/assets/ad4bb05d-c47f-4cd8-a6ce-aabff7be6a59" />
 
 ## Overview
