@@ -129,10 +129,6 @@ For following along to build the headphones use the parts in the folder titled "
 
 [Radio Module $8.99 (Amazon)](https://www.amazon.com/Rakstore-Stereo-RDA5807M-Wireless-RRD-102/dp/B09M6QSTSF?crid=2Y21AEFTH0W7I&dib=eyJ2IjoiMSJ9.ItkvaRmZ95oKU8sULD_wHae7DfWtuBJOPHxgDqrDNAwapRaQ6gYzgpXOeU0HwGNeDrC7eNxuy20q2kmtI-k2JDAlaWyni3aAyaPgVjyYUqMjuSHPuEM3-xQ4tqfWzpFQtE8WAEXFavML5yyKHX1y2A.cUUue0LAeBcVpi6ww5SC0EuPEt2LUny4dc6HKzBJDbE&dib_tag=se&keywords=RDA5807M&qid=1791732090&s=electronics&sprefix=rda5807m%2Celectronics%2C154&sr=1-2)
 
-[Radio ICs $11.39 (Amazon)](https://a.co/d/0eCua2wu)
-
-[Radio Breakout $16.99 (Amazon)](https://a.co/d/0b9Lg7HB)
-
 [3.5mm connectors $9.99 (Amazon)](https://a.co/d/08oeTAB9)
 
 [PETG-CF $18.04 (Amazon)](https://www.amazon.com/SUNLU-Carbon-Fiber-Filament-1-75mm/dp/B0FVRX858K/ref=sr_1_4?dib=eyJ2IjoiMSJ9.LoxWgykcDkvF0IsOsSER6lWHdM0JeHKLFhD6KuwdkdfpxuMdv_53pdT8e9rHjUTxiZQiVYgNXx_pgXa5llgsbELDCUtW2GxgjWpQ2LDlBB33PwxUfZ7-KYE6RCWUEkdF0-WpBM_AM9ThFT-eyXUFxSJDpSEK3-_Dt45dGmCp381U9wNbKCTCp71oUHZAt9fx-tOaUNn2q46j-lJ3_YSkIZZ84OsTr1KZAODSpmjfuBw.rNG4sGPPEQ6KnhOZmIWhrDC3VJIIxafhp46-4gAWH2k&dib_tag=se&keywords=sunlu%2Bpetg%2Bcf&qid=1794773347&sr=8-4&th=1)
