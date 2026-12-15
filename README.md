@@ -109,18 +109,18 @@ For following along to build the headphones use the parts in the folder titled "
 ## Considerations
 
 ## BOM
-| Linked Item                   | Unit Price | Quantity | Total price |   |
-|-------------------------------|------------|----------|-------------|---|
-| Black PLA+                    |     $14.99 |        1 |       14.99 |   |
-| TPU 95A                       |     $20.99 |        1 |       20.99 |   |
-| 40mm Drivers                  |     $24.50 |        1 |        24.5 |   |
-| Ear pads + Band pad           |     $15.99 |        1 |       15.99 |   |
-| 120 Wire mesh                 |      $7.99 |        1 |        7.99 |   |
-| Dishwasher Insulation Blanket |     $24.99 |        1 |       24.99 |   |
-| OLED Screen                   |      $7.49 |        1 |        7.49 |   |
-| PCM5102 DAC                   |      $8.88 |        1 |        8.88 |   |
-| ESP-WROOM-32 Dev Board        |     $16.99 |        1 |       16.99 |   |
-| Radio Module                  |      $8.99 |        1 |        8.99 |   |
-| 3.5mm connectors              |      $9.99 |        1 |        9.99 |   |
-| PETG-CF                       |     $18.04 |        1 |       18.04 |   |
-| Arduino Nano                  |     $13.99 |        1 |       13.99 |   |
+| Linked Item                   | Unit Price | Quantity | Total price |
+|-------------------------------|------------|----------|-------------|
+| Black PLA+                    |     $14.99 |        1 |       14.99 |
+| TPU 95A                       |     $20.99 |        1 |       20.99 |
+| 40mm Drivers                  |     $24.50 |        1 |        24.5 |
+| Ear pads + Band pad           |     $15.99 |        1 |       15.99 |
+| 120 Wire mesh                 |      $7.99 |        1 |        7.99 |
+| Dishwasher Insulation Blanket |     $24.99 |        1 |       24.99 |
+| OLED Screen                   |      $7.49 |        1 |        7.49 |
+| PCM5102 DAC                   |      $8.88 |        1 |        8.88 |
+| ESP-WROOM-32 Dev Board        |     $16.99 |        1 |       16.99 |
+| Radio Module                  |      $8.99 |        1 |        8.99 |
+| 3.5mm connectors              |      $9.99 |        1 |        9.99 |
+| PETG-CF                       |     $18.04 |        1 |       18.04 |
+| Arduino Nano                  |     $13.99 |        1 |       13.99 |
